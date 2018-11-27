@@ -13,6 +13,7 @@ payload to add employee without supervisor details:
         "address": "saint marc",
         "status": true,
         "role": "dev",
+        "salary": 123456,
         "leaves": {
             "leavesAllowed": 5
         }
@@ -24,6 +25,7 @@ payload to an add employee with supervisor details:
         "name": "abc",
         "dob": "2012-11-11",
         "address": "saint marc",
+        "salary": 12345,
         "status": true,
         "role": "dev",
         "leaves": {
@@ -51,6 +53,7 @@ Payload:
          "name": "harinder",
          "dob": "2018-11-11",
          "address": "saint marc",
+         "salary": 12345,
          "status": true,
          "role": "dev",
          "supervisor":{
